@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="course.TestComponents.Listeners"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="Erro validation cases(failed)">
+    <classes>
+      <class name="course.test.ErrorValidationsTest">
+        <methods>
+          <include name="productErrorValidation"/>
+          <include name="LoginErrorValidation"/>
+          <include name="teardown"/>
+          <include name="launchApplication"/>
+        </methods>
+      </class> <!-- course.test.ErrorValidationsTest -->
+    </classes>
+  </test> <!-- Erro validation cases(failed) -->
+</suite> <!-- Failed suite [Suite] -->
